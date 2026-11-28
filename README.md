@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ramsés 👋</h1>
+<h1 align="center">Hi, I'm Ramses 👋</h1>
 
 <p align="center">
   <b>Anesthesiologist & PhD. I put people to sleep and wake models up.</b>
